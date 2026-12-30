@@ -1,8 +1,11 @@
 # XDAV Terminal
 
-An interactive, browser-based terminal, built with React, TypeScript, Vite, and xterm.js.
+[![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
+[![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://reactjs.org/)
+[![xTerm.js](https://img.shields.io/badge/xterm.js-6-blue?style=for-the-badge&logo=xterm.js&logoColor=white)](https://xtermjs.org/)
 
-**Live demo:** [daydin14.github.io/terminal](https://daydin14.github.io/terminal/)
+An interactive, browser-based terminal, built with React, TypeScript, Vite, and xterm.js.
 
 ## Overview
 
